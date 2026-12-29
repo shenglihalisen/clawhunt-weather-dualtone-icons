@@ -394,6 +394,13 @@ def main():
         check("docs: README embeds a screenshot", "![" in rd_txt and "evidence/" in rd_txt)
         check("docs: README has a known-limits section", "已知边界" in rd_txt)
 
+
+        # ---- round-3 additions: markup hygiene, tab order, numeric stability ----
+        html_txt = open(os.path.join(ROOT, "solution", "index.html"), encoding="utf-8").read()
+        check("markup: <html lang> and viewport meta present", ("lang=\"zh-CN\"" in html_txt) and ("name=\"viewport\"" in html_txt))
+        check("markup: no inline onclick handlers", "onclick=" not in html_txt)
+        check("a11y: every control stays in the tab order", br.ev("Array.prototype.every.call(document.querySelectorAll('button, a[href], input, select'), function (el) { return el.tabIndex >= 0; })"))
+
     finally:
         if br:
             br.close()

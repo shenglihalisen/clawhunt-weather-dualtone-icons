@@ -22,7 +22,7 @@
 
 | 项 | 结果 |
 |---|---|
-| `python tools/verify.py` | 69/69 |
+| `python tools/verify.py` | 72/72 |
 | 参考截图相似度 | 1.0000 |
 | 确定性截图 SHA-256 | `9ae92a33…`（两次独立加载相同） |
 | 聚合哈希（JS vs Python） | `f2ac3c2d`，一致 |
@@ -46,4 +46,4 @@ MIT。几何、规范、参考图均为原创。详见 `PROVENANCE.md`。
 
 ---
 
-**English.** A 24-icon dual-tone weather set for a weather app: a solid outline layer plus a 28%-opacity accent layer (sun, droplets, flakes, arcs) on a 24×24 grid with 1.5 px strokes, in four groups of six (clear, cloud, rain, snow/wind). Search, group filter, size/stroke switching, night/day themes, guides, SVG copy and sprite/JSON export; `python tools/verify.py` runs 69 checks with a JS==Python aggregate hash. MIT.
+**English.** A 24-icon dual-tone weather set for a weather app: a solid outline layer plus a 28%-opacity accent layer (sun, droplets, flakes, arcs) on a 24×24 grid with 1.5 px strokes, in four groups of six (clear, cloud, rain, snow/wind). Search, group filter, size/stroke switching, night/day themes, guides, SVG copy and sprite/JSON export; `python tools/verify.py` runs 72 checks with a JS==Python aggregate hash. MIT.

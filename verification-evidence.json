@@ -1,5 +1,5 @@
 {
-  "summary": "ALL CHECKS PASSED (69/69)",
+  "summary": "ALL CHECKS PASSED (72/72)",
   "checks": [
     {
       "name": "file README.md",
@@ -343,6 +343,21 @@
     },
     {
       "name": "docs: README has a known-limits section",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "markup: <html lang> and viewport meta present",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "markup: no inline onclick handlers",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "a11y: every control stays in the tab order",
       "ok": true,
       "detail": ""
     }
