@@ -294,7 +294,7 @@
     {
       "name": "determinism: identical SHA-256 after reload",
       "ok": true,
-      "detail": "d7e06d3f2e44c2be"
+      "detail": "9ae92a33ca20c37b"
     },
     {
       "name": "viewport 390 no horizontal overflow",
@@ -323,6 +323,6 @@
     }
   ],
   "reference_similarity": 1.0,
-  "determinism_sha256": "d7e06d3f2e44c2be58c5a786540baaaced7107e2776b9d7d4234845e57e5cc73",
+  "determinism_sha256": "9ae92a33ca20c37b90d55dc1dab263feecaeef4370c5cd6b812b607c7ce985b1",
   "agg_hash": "f2ac3c2d"
 }

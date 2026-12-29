@@ -9,7 +9,7 @@
 | V2 | 每枚图标由 `3–6` 个几何原语构成，全部数值坐标落在 `0..24` | `verify.py` coordinate checks |
 | V3 | 晴空 / 云层 / 降水 / 风雪 四组各 6 枚，名称与 ID 唯一，可辨识对应语义 | `verify.py` group / unique checks；参考图目检 |
 | V4 | 两套主题下角色色映射严格符合规范，强调色仅用于 `a`/`d` | `solution/app.js roleColor`、`verify.py` theme check |
-| V5 | 参考成品 1440×900 截图与 `inputs/design/reference.png` 相似度 ≥ 0.985（通道差 > 12/255 像素 ≤ 1.5%） | `verify.py` reference similarity |
+| V5 | 参考成品 1440×900 截图与 `inputs/design/reference.png` 相似度 ≥ 0.985（实测 `1.0000`；通道差 > 12/255 像素 ≤ 1.5%） | `verify.py` reference similarity |
 
 ## 功能 F1–F6
 | ID | 判定条件 | 验证位置 |
@@ -28,7 +28,7 @@
 | Q2 | `solution/data.js` 内嵌 `ICON_SPEC` 与 `inputs/data/icons.json` 深度相等 | `verify.py` `data.js == icons.json` |
 | Q3 | `solution/` 除 SVG `xmlns` 外无 `http(s)://` 引用；加载资源全部来自 `127.0.0.1`；console error = 0 | `verify.py` offline / resource / console checks |
 | Q4 | 三档视口 390 / 768 / 1440 下 `scrollWidth <= innerWidth` | `verify.py` viewport checks |
-| Q5 | 确定性：同状态两次独立加载截图 SHA-256 完全相同；JS 聚合哈希与 Python 独立复算一致 | `verify.py` determinism / aggHash checks |
+| Q5 | 确定性：同状态两次独立加载截图 SHA-256 完全相同（实测 `9ae92a33ca20c37b…`）；JS 聚合哈希与 Python 独立复算一致（实测 `f2ac3c2d`） | `verify.py` determinism / aggHash checks |
 | Q6 | `python tools/verify.py` 末行 `ALL CHECKS PASSED (n/n)` | `verification-evidence.json` |
 
 ## 反向检查
