@@ -1,5 +1,8 @@
 # 气象图谱 · 双层填色天气图标系统
 
+![首屏截图](evidence/shot_1440.png)
+
+
 给一款天气 App 做的 24 枚天气图标：主体轮廓 + 一层 28% 不透明度的氛围色（太阳、水滴、雪花、光弧），24×24 网格、1.5 px 描边、圆头圆角。按「晴空 / 云层 / 降水 / 风雪」四组各 6 枚。
 
 ## 怎么跑
@@ -19,7 +22,7 @@
 
 | 项 | 结果 |
 |---|---|
-| `python tools/verify.py` | 64/64 |
+| `python tools/verify.py` | 69/69 |
 | 参考截图相似度 | 1.0000 |
 | 确定性截图 SHA-256 | `9ae92a33…`（两次独立加载相同） |
 | 聚合哈希（JS vs Python） | `f2ac3c2d`，一致 |
@@ -32,10 +35,15 @@
 - 主题两套：「夜象暗 / 晴昼亮」，角色色映射在 `inputs/design/spec.md`。
 - 每枚图标 3–6 个原语；同名/同 ID 不允许；导出 Sprite 与 JSON 必须与 `icons.json` 独立复算一致。
 
+## 已知边界
+
+- 氛围层固定 28% 不透明度，深浅主题下观感不同但数值不变。
+- 图标几何由脚本生成，改几何需重跑生成与打包脚本。
+
 ## 授权
 
 MIT。几何、规范、参考图均为原创。详见 `PROVENANCE.md`。
 
 ---
 
-**English.** A 24-icon dual-tone weather set for a weather app: a solid outline layer plus a 28%-opacity accent layer (sun, droplets, flakes, arcs) on a 24×24 grid with 1.5 px strokes, in four groups of six (clear, cloud, rain, snow/wind). Search, group filter, size/stroke switching, night/day themes, guides, SVG copy and sprite/JSON export; `python tools/verify.py` runs 64 checks with a JS==Python aggregate hash. MIT.
+**English.** A 24-icon dual-tone weather set for a weather app: a solid outline layer plus a 28%-opacity accent layer (sun, droplets, flakes, arcs) on a 24×24 grid with 1.5 px strokes, in four groups of six (clear, cloud, rain, snow/wind). Search, group filter, size/stroke switching, night/day themes, guides, SVG copy and sprite/JSON export; `python tools/verify.py` runs 69 checks with a JS==Python aggregate hash. MIT.

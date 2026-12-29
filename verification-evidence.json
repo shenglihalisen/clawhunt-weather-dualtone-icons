@@ -1,5 +1,5 @@
 {
-  "summary": "ALL CHECKS PASSED (64/64)",
+  "summary": "ALL CHECKS PASSED (69/69)",
   "checks": [
     {
       "name": "file README.md",
@@ -320,6 +320,31 @@
       "name": "all loaded resources local (no external hosts)",
       "ok": true,
       "detail": "['http://127.0.0.1:8167/styles.css', 'http://127.0.0.1:8167/data.js', 'http://127.0.0.1:8167/app.js']"
+    },
+    {
+      "name": "a11y: CSS defines :focus-visible styles",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "a11y: CSS honours prefers-reduced-motion",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "a11y: page exposes keyboard-focusable controls",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "docs: README embeds a screenshot",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "docs: README has a known-limits section",
+      "ok": true,
+      "detail": ""
     }
   ],
   "reference_similarity": 1.0,
