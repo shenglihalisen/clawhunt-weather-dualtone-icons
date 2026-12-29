@@ -9,3 +9,8 @@
 
 - 校验增强：`<html lang>` + viewport meta 存在、无内联 `onclick`、所有可交互控件 `tabIndex >= 0`（仍在 Tab 序列里）；本包数值稳定性扫描（见 verify.py 的 `stability:` 断言）。
 - 复验总数 69 → 72，`python tools/verify.py` 全过（72/72）。
+
+## Round 4
+
+- 新增 `ACCEPTANCE.md`：五条验收标准逐条对照 + 一键复验命令 + 内容深度事实表。
+- README 追加 768 / 390 两档截图与 ACCEPTANCE 链接。

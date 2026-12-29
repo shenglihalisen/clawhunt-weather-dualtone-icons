@@ -2,6 +2,8 @@
 
 ![首屏截图](evidence/shot_1440.png)
 
+![768px](evidence/shot_768.png) · ![390px](evidence/shot_390.png)
+
 
 给一款天气 App 做的 24 枚天气图标：主体轮廓 + 一层 28% 不透明度的氛围色（太阳、水滴、雪花、光弧），24×24 网格、1.5 px 描边、圆头圆角。按「晴空 / 云层 / 降水 / 风雪」四组各 6 枚。
 
@@ -34,6 +36,8 @@
 - 四个语义角色：`p` 主体轮廓、`s` 辅助结构、`a` 氛围层（`fill-opacity="0.28"`）、`d` 实心点。
 - 主题两套：「夜象暗 / 晴昼亮」，角色色映射在 `inputs/design/spec.md`。
 - 每枚图标 3–6 个原语；同名/同 ID 不允许；导出 Sprite 与 JSON 必须与 `icons.json` 独立复算一致。
+
+> 逐条验收自查：[ACCEPTANCE.md](ACCEPTANCE.md)
 
 ## 已知边界
 
