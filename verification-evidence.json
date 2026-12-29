@@ -1,0 +1,328 @@
+{
+  "summary": "ALL CHECKS PASSED (64/64)",
+  "checks": [
+    {
+      "name": "file README.md",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "file LICENSE",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "file PROVENANCE.md",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "file rubric.md",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "file verification-evidence.json",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "file task/brief.md",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "file inputs/data/icons.json",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "file inputs/design/spec.md",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "file inputs/design/reference.png",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "file solution/README.md",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "file solution/index.html",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "file solution/styles.css",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "file solution/data.js",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "file solution/app.js",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "file tools/gen_icons.py",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "file tools/build_data_js.py",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "file tools/capture_reference.py",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "file tools/verify.py",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "file evidence/shot_390.png",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "file evidence/shot_768.png",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "file evidence/shot_1440.png",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "spec grid == 24",
+      "ok": true,
+      "detail": "24"
+    },
+    {
+      "name": "spec stroke == 1.5",
+      "ok": true,
+      "detail": "1.5"
+    },
+    {
+      "name": "spec linecap/linejoin == round",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "spec padding == 2",
+      "ok": true,
+      "detail": "2"
+    },
+    {
+      "name": "spec groups == 4",
+      "ok": true,
+      "detail": "['晴空', '云层', '降水', '风雪']"
+    },
+    {
+      "name": "icon count == 24",
+      "ok": true,
+      "detail": "24"
+    },
+    {
+      "name": "icon ids unique",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "icon names unique",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "group 晴空 has 6 icons",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "group 云层 has 6 icons",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "group 降水 has 6 icons",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "group 风雪 has 6 icons",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "all primitive roles valid",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "all primitive types valid",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "all path commands valid",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "all 1065 numeric coordinates inside 0..24 grid",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "every icon has 3..6 primitives",
+      "ok": true,
+      "detail": "{'sunny': 3, 'partly': 3, 'moon': 3, 'crescent-night': 3, 'starry-night': 3, 'sunrise': 4, 'cloud': 3, 'overcast': 3, 'stratus': 3, 'cumulus': 3, 'cirrus': 3, 'fog': 3, 'drizzle': 4, 'rain': 6, 'downpour': 6, 'showers': 4, 'thunder': 3, 'hail': 4, 'snow': 3, 'sleet': 3, 'wind': 3, 'typhoon': 3, 'dust': 5, 'rainbow': 3}"
+    },
+    {
+      "name": "solution/data.js parses",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "data.js == icons.json",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no external http(s) URLs except SVG xmlns",
+      "ok": true,
+      "detail": "['http://www.w3.org/2000/svg', 'http://www.w3.org/2000/svg', 'http://www.w3.org/2000/svg']"
+    },
+    {
+      "name": "browser: 24 cards rendered",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "browser: initial state",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "browser: aggHash matches Python",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "reference.png similarity >= 0.985",
+      "ok": true,
+      "detail": "1.0000 mismatch_pixels=0/1296000"
+    },
+    {
+      "name": "search '雷暴' -> 1 card (thunder)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "group '降水' -> 6 cards",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "size 64 -> svg width 64",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "stroke 2 -> stroke-width 2",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "theme light -> body attr + primary color",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "guides -> construction overlay",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "click card -> inspector name",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "inspector code == Python svg_of(thunder)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "copy SVG == Python svg_of(thunder)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "keyboard Enter selects snow",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "sprite export == Python recomputation",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "sprite has 24 symbols",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "JSON export has 24 icons",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "determinism: identical SHA-256 after reload",
+      "ok": true,
+      "detail": "d7e06d3f2e44c2be"
+    },
+    {
+      "name": "viewport 390 no horizontal overflow",
+      "ok": true,
+      "detail": "{'sw': 390, 'iw': 390}"
+    },
+    {
+      "name": "viewport 768 no horizontal overflow",
+      "ok": true,
+      "detail": "{'sw': 768, 'iw': 768}"
+    },
+    {
+      "name": "viewport 1440 no horizontal overflow",
+      "ok": true,
+      "detail": "{'sw': 1440, 'iw': 1440}"
+    },
+    {
+      "name": "console error count == 0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "all loaded resources local (no external hosts)",
+      "ok": true,
+      "detail": "['http://127.0.0.1:8167/styles.css', 'http://127.0.0.1:8167/data.js', 'http://127.0.0.1:8167/app.js']"
+    }
+  ],
+  "reference_similarity": 1.0,
+  "determinism_sha256": "d7e06d3f2e44c2be58c5a786540baaaced7107e2776b9d7d4234845e57e5cc73",
+  "agg_hash": "f2ac3c2d"
+}
